@@ -51,23 +51,17 @@
   * _Write reply and tap "Send"_
   * _Tap date icon_
 6. **Date detail screen:**
-  * _Tap date picker and select date_ (dates that match has selected as preferred are highlighted)
-  * _Tap activity search and select activity_ (act
-  * 3 seconds later, "match is typing" animated icon appears
-  * 5 seconds later, incoming message appears
-  * 15 seconds later, incoming message appears with suggested date
-  * _Tap date suggestion_
-6. **Date detail screen:** _Tap "Reject"_
-  * _Select reason (date/time)_
-  * Rejection confirmation appears with "Would you like to send [name] a message?" _Tap "Send message"_
-7. **Messages interface:** Date suggestion appears in rejected status
-  * _Write message explaining rejection and tap "Send"_
-  * 3 seconds later, "match is typing" animated icon appears
-  * 5 seconds later, incoming message appears with revised date
-  * _Tap date suggestion_
-8. **Date detail screen:** _Tap "Accept"_
-  * Acceptance confirmation appears with "Add to Calendar" _Tap "Add to Calendar"_
-  * [ Resolution of Add to Calendar? ] 
-9. **Messages interface:** Date suggestion appears in accepted status
-  * "match is typing" animated icon appears
-  * 3 seconds later, incoming message appears
+  * _Tap date picker and select day/time (dates that match has selected as preferred are highlighted)
+  * _Tap activity search and select activity_ (match's preferred activities are highlighted)
+  * _Tap venue search and select venue_ (match's preferred venues are highlighted)
+  * _Tap "Send date"_, date detail screen is dismissed
+7. **Messages interface:**
+  * After 5 seconds, date shows as rejected
+  * _Tap date icon_
+8. **Date detail screen:**
+  * _Tap day/time_, date picker opens
+  * _Tap new day/time_
+  * _Tap "Send date"_
+9. **Messages interface:**
+  * After 5 seconds, date shows as accepted
+  * _Write reply and tap "Send"_
