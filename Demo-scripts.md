@@ -51,7 +51,7 @@
   * _Write reply and tap "Send"_
   * _Tap date icon_
 6. **Date detail screen:**
-  * _Tap date picker and select day/time (dates that match has selected as preferred are highlighted)
+  * _Tap date picker and select day/time_ (dates that match has selected as preferred are highlighted)
   * _Tap activity search and select activity_ (match's preferred activities are highlighted)
   * _Tap venue search and select venue_ (match's preferred venues are highlighted)
   * _Tap "Send date"_, date detail screen is dismissed
